@@ -1,8 +1,8 @@
 public class AdvancedCalculator {
 
-    public static double power(double base, int exponent) {
-        if (base == 0 && exponent < 0)
-            throw new ArithmeticException("Cannot raise 0 to a negative power.");
+    public static double power(double base, int exponent) {							//Fix the issue
+        if (base == 0 && exponent < 0)												//When base == 0 and exponent is negative, this method throws an ArithmeticException
+            throw new ArithmeticException("Cannot raise 0 to a negative power.");   //Unit tests validate that an exception is thrown for this case
         return Math.pow(base, exponent);
     }
 
